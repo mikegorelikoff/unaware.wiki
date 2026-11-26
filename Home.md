@@ -2,7 +2,7 @@
 
 Give Codex or Claude Code an engineering objective and examples of what “correct” means. The host plans the work, the local runtime coordinates workers, and verification produces evidence tied to a candidate. You can inspect the candidate before deciding what goes into your branch.
 
-![Engineering work moves from an objective through execution and independent verification to a reviewable Git candidate.](https://raw.githubusercontent.com/mikegorelikoff/unaware/4415e191ed0087bbe00657c32792f89aef317176/assets/factory-architecture.png)
+![Engineering work moves from an objective through execution and independent verification to a reviewable Git candidate.](https://raw.githubusercontent.com/mikegorelikoff/unaware/1bfc6179158cc011af232edb7c3e85561c770a02/assets/factory-architecture.png)
 
 **First visit?** Start with [Your first run](https://github.com/mikegorelikoff/unaware/wiki/getting-started). It takes you from the installer to inspecting a real Python file.
 
@@ -16,6 +16,7 @@ Give Codex or Claude Code an engineering objective and examples of what “corre
 | See what a successful run actually produced | [Worked example and evidence](https://github.com/mikegorelikoff/unaware/wiki/worked-example) |
 | Return after an interruption, pause work or diagnose a wait | [Runs and recovery](https://github.com/mikegorelikoff/unaware/wiki/runs-and-recovery) |
 | Review a change and decide whether to integrate it | [Verification and delivery](https://github.com/mikegorelikoff/unaware/wiki/verification) |
+| Run a verified web app and API together | [Package a product for one host](https://github.com/mikegorelikoff/unaware/wiki/package-a-product) |
 | Inspect the same state directly from a shell | [Operator CLI](https://github.com/mikegorelikoff/unaware/wiki/operator-cli) |
 | Diagnose installation, provider or verification failures | [Troubleshooting](https://github.com/mikegorelikoff/unaware/wiki/faq) |
 

@@ -16,5 +16,6 @@
 
 - [Runs and recovery](https://github.com/mikegorelikoff/unaware/wiki/runs-and-recovery)
 - [Verification and delivery](https://github.com/mikegorelikoff/unaware/wiki/verification)
+- [Package a web app and SQLite API](https://github.com/mikegorelikoff/unaware/wiki/package-a-product)
 - [Inspect a run from the terminal](https://github.com/mikegorelikoff/unaware/wiki/operator-cli)
 - [Troubleshooting](https://github.com/mikegorelikoff/unaware/wiki/faq)

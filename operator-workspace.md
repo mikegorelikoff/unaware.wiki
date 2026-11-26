@@ -28,9 +28,9 @@ For example, open Agents and choose an observed failure state and the provider y
 
 ## Track work on a board
 
-Open **Runs** or **Agents** and choose **Board**. Follow work across Queued, Running, Verifying, Blocked and Done. Additional recorded states appear when present. The same search, filters and sort apply to both layouts. Choose a run title to inspect its history, or select a linked task to open its evidence. Provider initials identify assigned workers. The runtime moves cards when it records a state transition.
+Open **Runs** or **Agents** and choose **Board**. Follow work across Queued, Running, Verifying, Blocked and Done. Additional recorded states appear when present. The same search, filters and sort apply to both layouts. Choose a run title to inspect its history, or select a linked task to open its evidence. Provider badges show the assigned provider’s name and initials. Task cards also show the assigned role and the latest attempt’s model when recorded. The runtime moves cards when it records a state transition.
 
-![Factory work distributed across five recorded workflow stages](https://raw.githubusercontent.com/mikegorelikoff/unaware/4415e191ed0087bbe00657c32792f89aef317176/assets/workspace-board.png)
+![Factory work distributed across five recorded workflow stages](https://raw.githubusercontent.com/mikegorelikoff/unaware/1bfc6179158cc011af232edb7c3e85561c770a02/assets/workspace-board.png)
 
 ## Inspect a task
 
@@ -38,9 +38,9 @@ Open a task from its run, agent assignment or task metrics. The task opens on it
 
 The sidebar, header and rounded workspace frame stay in place while the working area scrolls through a long diff. On a phone, open the drawer to change destinations.
 
-The **Changes** tab shows the original and delivered file identity and a bounded unified diff. The UI can withhold a sensitive file or show a pending preview while work is in progress. **Execution** shows recorded attempts, provider, model, timestamps and lifecycle. **Verification** shows the checks, repairs, exact tree and receipt hashes available for this task. A skill-bound verifier can also report its expected and observed digests and result. Choose **Open task evidence** to inspect the project-scoped JSON.
+In **Changes**, the filename carries an Added, Modified, Removed or Unchanged badge. Signed counts show additions and removals across the compared file, even when the visible patch is truncated. In the example below, the accepted sort function adds three lines and removes one. The base commit and candidate tree identify the exact comparison. The UI can withhold a sensitive file or show a pending preview while work is in progress. **Execution** shows each attempt’s outcome, provider, assigned role, observed model, timestamps and lifecycle. **Verification** shows the checks, repairs, exact tree and receipt hashes available for this task. A skill-bound verifier can also report its expected and observed digests and result. Choose **Open task evidence** to inspect the project-scoped JSON.
 
-![A verified task showing the exact delivered file and bounded patch](https://raw.githubusercontent.com/mikegorelikoff/unaware/4415e191ed0087bbe00657c32792f89aef317176/assets/workspace-task.png)
+![A verified task showing the exact delivered file and bounded patch](https://raw.githubusercontent.com/mikegorelikoff/unaware/1bfc6179158cc011af232edb7c3e85561c770a02/assets/workspace-task.png)
 
 ## What v0.2 verifies
 
@@ -59,13 +59,13 @@ Use the **Analytics** group in the sidebar. **Overview** summarizes current fact
 
 Search and sort the task table to find expensive or repeated work, then open its run or task. Choose a UTC date range in the analytics header to scope dated activity. Current-state counts carry a current-state label. Use Table or Graph on comparable breakdowns to examine the same filtered records. Choose a measure when units differ. Available controls include run scope, text search and section-specific filters. Cmd/Ctrl+B collapses the sidebar to icons. Cmd/Ctrl+K opens command search. On mobile use the navigation drawer.
 
-![Factory metrics in the operator workspace](https://raw.githubusercontent.com/mikegorelikoff/unaware/4415e191ed0087bbe00657c32792f89aef317176/assets/workspace-metrics.png)
+![Factory metrics in the operator workspace](https://raw.githubusercontent.com/mikegorelikoff/unaware/1bfc6179158cc011af232edb7c3e85561c770a02/assets/workspace-metrics.png)
 
 [Analytics controls, time windows and cost examples](https://github.com/mikegorelikoff/unaware/wiki/factory-analytics)
 
 ## Open the result
 
-Open the delivery directory named in the objective details. It contains `application.zip`, `LAUNCH.md`, `application-build.toon` and the execution report. Extract the ZIP to an empty directory and use **its** launch command. The launch file describes the generated product. The factory workspace remains available separately.
+Open the delivery directory named in the objective details. It contains `application.zip`, `LAUNCH.md`, `application-build.toon` and the execution report. Extract the ZIP to an empty directory and use **its** launch command. The launch file describes the generated product. The factory workspace remains available separately. To serve two accepted deliveries together, see [Package a web app and SQLite API](https://github.com/mikegorelikoff/unaware/wiki/package-a-product).
 
 The build receipt identifies the base, Git tree, artifact hash and executed cases. A failed application journey retains evidence and can lead to a bounded repair against the same acceptance criteria. Keep the project state and pinned factory generation for later inspection.
 
@@ -88,11 +88,11 @@ publish_candidates: true
 
 Start the workspace with the repository-scoped FACTORY_LOCAL_FORGE_TOKEN in its environment. The target must already contain the captured base. The independent CI and reviewer identities must post their own results in Gitea. Automatic publication pushes the admitted candidate branch and opens the pull request. The queue records the merge after reading the target back.
 
-![Agents in the local workspace](https://raw.githubusercontent.com/mikegorelikoff/unaware/4415e191ed0087bbe00657c32792f89aef317176/assets/workspace-agents.png)
+![Agents in the local workspace](https://raw.githubusercontent.com/mikegorelikoff/unaware/1bfc6179158cc011af232edb7c3e85561c770a02/assets/workspace-agents.png)
 
 Open the navigation drawer on a phone to switch views. Scroll the workspace pane to reach later records and open a row for its details.
 
-![Mobile workspace](https://raw.githubusercontent.com/mikegorelikoff/unaware/4415e191ed0087bbe00657c32792f89aef317176/assets/workspace-mobile.png)
+![Mobile workspace](https://raw.githubusercontent.com/mikegorelikoff/unaware/1bfc6179158cc011af232edb7c3e85561c770a02/assets/workspace-mobile.png)
 
 Use a project-configured target for integration. Keep provider or Gitea tokens in the operator process environment. A project without integration settings can still produce a verified, runnable candidate.
 
