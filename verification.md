@@ -24,7 +24,7 @@ Git delivery needs an existing base commit. A case that the factory cannot verif
 
 For an exact fixture, hashing the worker's output after the fact identifies the file but cannot show it was the required file. For a function, one successful example says nothing about a boundary case you never supplied.
 
-![The approved base, verified tree and operator decision are distinct parts of a delivery.](https://raw.githubusercontent.com/mikegorelikoff/unaware/71d6f7424b4b4467de90fc3de17fe05f258c21cb/assets/candidate-review.png)
+![The approved base, verified tree and operator decision are distinct parts of a delivery.](https://raw.githubusercontent.com/mikegorelikoff/unaware/d2b495b7ed710b01db9504fb3df24712e333a918/assets/candidate-review.png)
 
 ## Acceptance conversation
 

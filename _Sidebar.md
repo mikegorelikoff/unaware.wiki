@@ -6,6 +6,8 @@
 
 **Using the factory**
 
+- [Operator workspace and project metrics](https://github.com/mikegorelikoff/unaware/wiki/operator-workspace)
+
 - [How the factory works](https://github.com/mikegorelikoff/unaware/wiki/how-it-works)
 - [What to say to the factory](https://github.com/mikegorelikoff/unaware/wiki/operator-prompts)
 - [A real run from plan to Git tree](https://github.com/mikegorelikoff/unaware/wiki/worked-example)
