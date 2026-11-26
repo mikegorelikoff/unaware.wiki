@@ -1,0 +1,1 @@
+Install unaware, give your agent a first objective, and verify the delivered result. [Read the operator guide](https://github.com/mikegorelikoff/unaware/tree/main/guide).
