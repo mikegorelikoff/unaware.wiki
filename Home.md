@@ -4,7 +4,7 @@ Give Codex or Claude Code an engineering objective and examples of what “corre
 
 ![Engineering work moves from an objective through execution and independent verification to a reviewable Git candidate.](https://raw.githubusercontent.com/mikegorelikoff/unaware/71d6f7424b4b4467de90fc3de17fe05f258c21cb/assets/factory-architecture.png)
 
-**First visit?** Start with [Your first run](https://github.com/mikegorelikoff/unaware/wiki/getting-started). It takes you from the installer to inspecting a real Python file. [Начать на русском](https://github.com/mikegorelikoff/unaware/wiki/start-in-russian).
+**First visit?** Start with [Your first run](https://github.com/mikegorelikoff/unaware/wiki/getting-started). It takes you from the installer to inspecting a real Python file.
 
 | What are you trying to do? | Open this page |
 | --- | --- |

@@ -1,7 +1,6 @@
 **Start here**
 
 - [Operating the unaware software factory](https://github.com/mikegorelikoff/unaware/wiki/Home)
-- [Как пользоваться фабрикой](https://github.com/mikegorelikoff/unaware/wiki/start-in-russian)
 - [Installation and agents](https://github.com/mikegorelikoff/unaware/wiki/install-and-agents)
 - [Getting started](https://github.com/mikegorelikoff/unaware/wiki/getting-started)
 
