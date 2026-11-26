@@ -16,7 +16,7 @@ Replace `ID` with the actual run identifier. Open the session in the original pr
 
 ## Choose the next action from the observed state
 
-![Three recovery paths for a paused run, a wait condition and a rejected candidate.](https://raw.githubusercontent.com/mikegorelikoff/unaware/66f294ca18cb2d26378b5a957a7ffc7d823162be/assets/run-recovery.png)
+![Three recovery paths for a paused run, a wait condition and a rejected candidate.](https://raw.githubusercontent.com/mikegorelikoff/unaware/4415e191ed0087bbe00657c32792f89aef317176/assets/run-recovery.png)
 
 1. **Find the run.** Reopen the original project. Ask to list persisted runs in its state directory. Match the objective as well as the ID, especially when several runs touch the same file.
 2. **Inspect its last attempt.** Read the task ID, current state, evidence and blocker. An interrupted chat, a stopped controller and an uncertain provider outcome require different decisions.

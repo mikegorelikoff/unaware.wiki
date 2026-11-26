@@ -26,6 +26,12 @@ Type into **Search runs**, **Search agents** or **Search merge queue** in the li
 
 For example, open Agents and choose an observed failure state and the provider you want to investigate. The menus offer values present in the current project. Each selected value has a removable chip. **Clear filters** removes the list facets and search text. In Runs, an exact Stage selection changes the preset to **All** so the preset does not hide matching work. Save the view to restore its search, sort and facets later. The URL also retains the selected view.
 
+## Track work on a board
+
+Open **Runs** or **Agents** and choose **Board**. Follow work across Queued, Running, Verifying, Blocked and Done. Additional recorded states appear when present. The same search, filters and sort apply to both layouts. Choose a run title to inspect its history, or select a linked task to open its evidence. Provider initials identify assigned workers. The runtime moves cards when it records a state transition.
+
+![Factory work distributed across five recorded workflow stages](https://raw.githubusercontent.com/mikegorelikoff/unaware/4415e191ed0087bbe00657c32792f89aef317176/assets/workspace-board.png)
+
 ## Inspect a task
 
 Open a task from its run, agent assignment or task metrics. The task opens on its own page inside the fixed workspace frame. Its local address uses `/tasks/<run-id>/<task-id>`. Copy the full URL to reopen the task directly. Browser Back and Forward restore the preceding view, and **Back to run** opens its parent run. Start with the assigned file and current result. Review the visible change, its baseline and candidate evidence, then follow the ordered attempts. The factory records the provider, model and outcome when observed. A failed check can lead to a repair against the same acceptance criteria. Use the verification receipt and Git identity to locate the exact candidate. Missing or withheld file previews are labeled.
@@ -34,7 +40,7 @@ The sidebar, header and rounded workspace frame stay in place while the working 
 
 The **Changes** tab shows the original and delivered file identity and a bounded unified diff. The UI can withhold a sensitive file or show a pending preview while work is in progress. **Execution** shows recorded attempts, provider, model, timestamps and lifecycle. **Verification** shows the checks, repairs, exact tree and receipt hashes available for this task. A skill-bound verifier can also report its expected and observed digests and result. Choose **Open task evidence** to inspect the project-scoped JSON.
 
-![A verified task showing the exact delivered file and bounded patch](https://raw.githubusercontent.com/mikegorelikoff/unaware/66f294ca18cb2d26378b5a957a7ffc7d823162be/assets/workspace-task.png)
+![A verified task showing the exact delivered file and bounded patch](https://raw.githubusercontent.com/mikegorelikoff/unaware/4415e191ed0087bbe00657c32792f89aef317176/assets/workspace-task.png)
 
 ## What v0.2 verifies
 
@@ -53,7 +59,7 @@ Use the **Analytics** group in the sidebar. **Overview** summarizes current fact
 
 Search and sort the task table to find expensive or repeated work, then open its run or task. Choose a UTC date range in the analytics header to scope dated activity. Current-state counts carry a current-state label. Use Table or Graph on comparable breakdowns to examine the same filtered records. Choose a measure when units differ. Available controls include run scope, text search and section-specific filters. Cmd/Ctrl+B collapses the sidebar to icons. Cmd/Ctrl+K opens command search. On mobile use the navigation drawer.
 
-![Factory metrics in the operator workspace](https://raw.githubusercontent.com/mikegorelikoff/unaware/66f294ca18cb2d26378b5a957a7ffc7d823162be/assets/workspace-metrics.png)
+![Factory metrics in the operator workspace](https://raw.githubusercontent.com/mikegorelikoff/unaware/4415e191ed0087bbe00657c32792f89aef317176/assets/workspace-metrics.png)
 
 [Analytics controls, time windows and cost examples](https://github.com/mikegorelikoff/unaware/wiki/factory-analytics)
 
@@ -82,11 +88,11 @@ publish_candidates: true
 
 Start the workspace with the repository-scoped FACTORY_LOCAL_FORGE_TOKEN in its environment. The target must already contain the captured base. The independent CI and reviewer identities must post their own results in Gitea. Automatic publication pushes the admitted candidate branch and opens the pull request. The queue records the merge after reading the target back.
 
-![Agents in the local workspace](https://raw.githubusercontent.com/mikegorelikoff/unaware/66f294ca18cb2d26378b5a957a7ffc7d823162be/assets/workspace-agents.png)
+![Agents in the local workspace](https://raw.githubusercontent.com/mikegorelikoff/unaware/4415e191ed0087bbe00657c32792f89aef317176/assets/workspace-agents.png)
 
 Open the navigation drawer on a phone to switch views. Scroll the workspace pane to reach later records and open a row for its details.
 
-![Mobile workspace](https://raw.githubusercontent.com/mikegorelikoff/unaware/66f294ca18cb2d26378b5a957a7ffc7d823162be/assets/workspace-mobile.png)
+![Mobile workspace](https://raw.githubusercontent.com/mikegorelikoff/unaware/4415e191ed0087bbe00657c32792f89aef317176/assets/workspace-mobile.png)
 
 Use a project-configured target for integration. Keep provider or Gitea tokens in the operator process environment. A project without integration settings can still produce a verified, runnable candidate.
 
