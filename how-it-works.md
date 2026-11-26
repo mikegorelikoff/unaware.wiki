@@ -2,7 +2,7 @@
 
 Suppose you ask for a rectangle area function. You talk to the host agent in Codex or Claude Code. Behind that conversation, three different things happen: a plan fixes what counts as correct, a worker proposes the code, and a verifier checks that proposal. Separating these jobs lets you see exactly which claim has been tested.
 
-![From the operator's objective to the host, worker and independent verifier. The controller persists the run throughout.](https://raw.githubusercontent.com/mikegorelikoff/unaware/d2b495b7ed710b01db9504fb3df24712e333a918/assets/factory-architecture.png)
+![From the operator's objective to the host, worker and independent verifier. The controller persists the run throughout.](https://raw.githubusercontent.com/mikegorelikoff/unaware/66f294ca18cb2d26378b5a957a7ffc7d823162be/assets/factory-architecture.png)
 
 | Who or what | What it does for the rectangle task | What you can inspect |
 | --- | --- | --- |

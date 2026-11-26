@@ -1,6 +1,6 @@
 # Verification and delivery
 
-Give the host a concrete contract before workers start. For a small function, state the module, arguments and expected return values. For a file, specify its expected bytes or structured fields. The factory selects checks it can execute for that contract.
+For a product objective, the workspace planner proposes observable acceptance steps before dispatch. When supplying a plan directly, give the host a concrete contract before workers start. For a small function, state the module, arguments and expected return values. For a file, specify its expected bytes or structured fields. The factory selects checks it can execute for that contract.
 
 ## Review a candidate
 
@@ -24,7 +24,13 @@ Git delivery needs an existing base commit. A case that the factory cannot verif
 
 For an exact fixture, hashing the worker's output after the fact identifies the file but cannot show it was the required file. For a function, one successful example says nothing about a boundary case you never supplied.
 
-![The approved base, verified tree and operator decision are distinct parts of a delivery.](https://raw.githubusercontent.com/mikegorelikoff/unaware/d2b495b7ed710b01db9504fb3df24712e333a918/assets/candidate-review.png)
+![The approved base, verified tree and operator decision are distinct parts of a delivery.](https://raw.githubusercontent.com/mikegorelikoff/unaware/66f294ca18cb2d26378b5a957a7ffc7d823162be/assets/candidate-review.png)
+
+## Reproduce an application result
+
+Open the delivered run in the workspace. Confirm that the build receipt has the expected Git tree, contract digest, passed checks and artifact SHA-256. Extract the delivered application.zip into an empty directory. Follow the command in LAUNCH.md from that directory, then repeat the user journey. A React browser delivery includes a locally bundled client and compiled modules. A WSGI service uses the database location given in its launch instructions.
+
+If an assertion failed, open the task’s Verification tab. Inspect the failed attempt and its subsequent repair, then check that the accepted result points to the same contract. An explicitly configured automatic integration must also satisfy the target's independent check and review before the merge is confirmed. [Application delivery in the workspace](https://github.com/mikegorelikoff/unaware/wiki/operator-workspace)
 
 ## Acceptance conversation
 
